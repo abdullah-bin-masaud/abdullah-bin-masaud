@@ -11,7 +11,7 @@
 ```yaml
 engineer:   Abdullah Bin Masaud
 degree:     BSc Computer Engineering, COMSATS University Islamabad (2026)
-focus:      [Edge AI, Computer Vision, Embedded Systems, Python]
+focus:      [Edge AI, Computer Vision, Embedded Systems, Python, DevOps]
 experience: [ML Intern @ Arch Technologies, Data Science Intern @ CodeAlpha]
 available:  Pakistan or Remote
 ```
@@ -68,6 +68,13 @@ Classification models with class-imbalance handling and ROC-AUC tuning.<br><br>
 <h3><a href="https://github.com/abdullah-bin-masaud/Realtime-Video-Sensor-Dashboard">Video &amp; Sensor Dashboard</a></h3>
 Live camera video and sensor telemetry streamed to the browser.<br><br>
 <code>Python</code> <code>Flask</code> <code>IoT</code>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/abdullah-bin-masaud/cloudnative-3tier-platform">DevOps: 3-Tier Containerized Platform</a></h3>
+NGINX reverse proxy, Node.js API and PostgreSQL orchestrated with Docker Compose, with a GitHub Actions build and deploy pipeline.<br><br>
+<code>Docker</code> <code>NGINX</code> <code>Node.js</code> <code>PostgreSQL</code> <code>CI/CD</code>
 </td>
 </tr>
 </table>
