@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Abdullah Bin Masaud, Computer Engineer: AI and computer vision, embedded systems, Python">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Abdullah Bin Masaud, Computer Engineer: AI, machine learning, computer vision, LLMs, edge AI, embedded systems">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b16"/><stop offset="1" stop-color="#0b2038"/></linearGradient>
 <linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="620" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#6ee7ff"/></linearGradient>
@@ -22,11 +22,10 @@ text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.mono{font-family:Consola
 <circle cx="700" cy="310" r="4" fill="#050b16" stroke="#6ee7ff" stroke-width="2"/>
 <circle cx="330" cy="62" r="4" fill="#050b16" stroke="#6ee7ff" stroke-width="2"/>
 <circle cx="880" cy="335" r="4" fill="#050b16" stroke="#6ee7ff" stroke-width="2"/>
-<text class="mono" x="64" y="104" font-size="18" fill="#4ade80">$ whoami</text>
-<text x="60" y="166" font-size="56" font-weight="800" fill="url(#nm)">Abdullah Bin Masaud</text>
-<text x="64" y="206" font-size="26" font-weight="600" fill="#e2e8f0">Computer Engineer</text>
-<text class="mono" x="64" y="240" font-size="18" fill="#93c5fd">AI &amp; Computer Vision | Embedded Systems | Python</text>
-<text class="mono" x="64" y="270" font-size="16" fill="#94a3b8">software that sees, senses and responds<tspan class="cur" fill="#6ee7ff"> _</tspan></text>
+<text x="60" y="146" font-size="56" font-weight="800" fill="url(#nm)">Abdullah Bin Masaud</text>
+<text x="64" y="190" font-size="26" font-weight="600" fill="#e2e8f0">Computer Engineer</text>
+<text class="mono" x="64" y="228" font-size="15" fill="#93c5fd">AI | Machine Learning | Computer Vision | LLMs | Edge AI | Embedded Systems</text>
+<text class="mono" x="64" y="262" font-size="16" fill="#94a3b8">software that sees, senses and responds<tspan class="cur" fill="#6ee7ff"> _</tspan></text>
 <g transform="translate(778,48)"><rect width="366" height="248" rx="12" fill="#07111f" stroke="#1d6f8f"/><path d="M0 206L130 130H236L366 206" fill="none" stroke="#163f5c" stroke-width="2"/><path d="M183 136V248" stroke="#163f5c" stroke-dasharray="10 10" stroke-width="2"/>
 <g class="box"><rect x="28" y="78" width="66" height="136" fill="#f472b6" fill-opacity=".08" stroke="#f472b6" stroke-width="2.5"/><rect x="28" y="58" width="62" height="20" fill="#f472b6"/><text class="mono" x="35" y="73" font-size="14" font-weight="700" fill="#050b16">person</text></g>
 <g class="box b2"><rect x="134" y="112" width="122" height="72" fill="#4ade80" fill-opacity=".08" stroke="#4ade80" stroke-width="2.5"/><rect x="134" y="92" width="38" height="20" fill="#4ade80"/><text class="mono" x="141" y="107" font-size="14" font-weight="700" fill="#050b16">car</text></g>
