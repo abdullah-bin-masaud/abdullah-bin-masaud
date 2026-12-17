@@ -3,27 +3,16 @@
 <p align="center">
   <a href="https://abdullah-bin-masaud.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit_website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website"></a>
   <a href="https://www.linkedin.com/in/abdullah-bin-masaud-59677335b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:abdullahmasaud10@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:abdullahmasaud10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-### Abdullah Bin Masaud
-
-**AI Engineer: LLM Agents, RAG, Computer Vision**
+### About
 
 I build AI applications end to end: LLM agents and RAG pipelines, computer vision models on edge devices,
 and the FastAPI backends, Docker setups and CI that run them. Computer Engineering graduate, COMSATS University
 Islamabad (2026). Open to AI / ML Engineer roles in Pakistan or remote.
 
-#### Selected projects
-
-- [DocMind-RAG-Assistant](https://github.com/abdullah-bin-masaud/DocMind-RAG-Assistant): answers questions about PDFs, with page citations
-- [AI-Job-Search-Copilot](https://github.com/abdullah-bin-masaud/AI-Job-Search-Copilot): ranks jobs by CV match and writes cover letters
-- [VisionAid](https://github.com/abdullah-bin-masaud/VisionAid): navigation aid for the visually impaired on a Raspberry Pi
-- [Road-Damage-Detection-YOLO](https://github.com/abdullah-bin-masaud/Road-Damage-Detection-YOLO): finds potholes in images and scores their severity
-- [inventory-api](https://github.com/abdullah-bin-masaud/inventory-api): REST API for stock, with user roles and reports
-- [it-job-market-insights](https://github.com/abdullah-bin-masaud/it-job-market-insights): analysis of 2,081 IT job postings
-
-#### Skills
+### Skills
 
 **LLM & agents:** LLM APIs (Groq, Gemini), RAG, tool calling, LangGraph, pgvector, LLM evaluation<br>
 **ML & vision:** Python, PyTorch, YOLO, OpenCV, ONNX, scikit-learn, pandas<br>
