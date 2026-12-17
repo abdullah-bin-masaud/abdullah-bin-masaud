@@ -16,14 +16,12 @@ Islamabad (2026). Open to AI / ML Engineer roles in Pakistan or remote.
 
 #### Selected projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [DocMind-RAG-Assistant](https://github.com/abdullah-bin-masaud/DocMind-RAG-Assistant) | Ask questions about PDFs, get answers with page citations | RAG, FastAPI, PostgreSQL, React |
-| [AI-Job-Search-Copilot](https://github.com/abdullah-bin-masaud/AI-Job-Search-Copilot) | Ranks jobs by CV match and writes cover letters; a truth check rejects invented skills | LLMs, Python |
-| [VisionAid](https://github.com/abdullah-bin-masaud/VisionAid) | Final-year project: navigation aid for the visually impaired on a Raspberry Pi 4B | YOLO, ONNX, OpenCV |
-| [Road-Damage-Detection-YOLO](https://github.com/abdullah-bin-masaud/Road-Damage-Detection-YOLO) | Pothole segmentation and severity scoring (mask mAP50 0.81 on a 14-image test set) | YOLO11-seg, PyTorch, ONNX |
-| [inventory-api](https://github.com/abdullah-bin-masaud/inventory-api) | REST API with JWT roles, stock audit trail and reports | FastAPI, SQLAlchemy, Docker, CI |
-| [it-job-market-insights](https://github.com/abdullah-bin-masaud/it-job-market-insights) | Analysis of 2,081 IT job postings from 411 companies | pandas, Matplotlib |
+- [DocMind-RAG-Assistant](https://github.com/abdullah-bin-masaud/DocMind-RAG-Assistant): answers questions about PDFs, with page citations
+- [AI-Job-Search-Copilot](https://github.com/abdullah-bin-masaud/AI-Job-Search-Copilot): ranks jobs by CV match and writes cover letters
+- [VisionAid](https://github.com/abdullah-bin-masaud/VisionAid): navigation aid for the visually impaired on a Raspberry Pi
+- [Road-Damage-Detection-YOLO](https://github.com/abdullah-bin-masaud/Road-Damage-Detection-YOLO): finds potholes in images and scores their severity
+- [inventory-api](https://github.com/abdullah-bin-masaud/inventory-api): REST API for stock, with user roles and reports
+- [it-job-market-insights](https://github.com/abdullah-bin-masaud/it-job-market-insights): analysis of 2,081 IT job postings
 
 #### Skills
 
